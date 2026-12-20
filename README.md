@@ -1,6 +1,6 @@
 # Saleem A. Al Dajani
 
-I'm an MIT PhD researcher building machine-learning systems to measure and model human aging from molecular, physiological, and behavioral data. I'm especially interested in models that connect biological mechanism with measurements people can collect continuously, such as wearables, voice, and movement.
+I'm an MIT PhD candidate building machine-learning systems to measure and model human aging from molecular, physiological, and behavioral data. I'm especially interested in models that connect biological mechanism with measurements people can collect continuously, such as wearables, voice, and movement.
 
 I also hold a PhD in Applied Physics from KAUST, and an SM in Nuclear Science and Engineering and SBs in Physics and Chemical-Biological Engineering from MIT. My path has run through quantum physics and reactor materials, Harvard Medical School–affiliated research groups, single-cell sequencing at the Broad Institute, particle physics at CERN, flash-memory testing for Europa Clipper at NASA JPL/Caltech, Crew Dragon avionics and launch engineering at SpaceX, and consulting at McKinsey.
 
